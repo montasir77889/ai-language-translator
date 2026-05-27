@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>AI Language Translator</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #1e293b;
+      padding: 30px;
+      width: 500px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    textarea {
+      width: 100%;
+      height: 140px;
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      resize: none;
+      font-size: 16px;
+      margin-bottom: 20px;
+      background: #334155;
+      color: white;
+    }
+
+    .selectors {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    select {
+      width: 45%;
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      background: #334155;
+      color: white;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      background: #38bdf8;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    .output {
+      margin-top: 25px;
+      background: #334155;
+      padding: 20px;
+      border-radius: 12px;
+      min-height: 100px;
+    }
+
+    .output h3 {
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+
+    #outputText {
+      line-height: 1.6;
+      font-size: 18px;
+    }
+
+    .footer {
+      margin-top: 20px;
+      text-align: center;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🌍 AI Language Translator</h1>
+
+    <textarea
+      id="inputText"
+      placeholder="Type something..."
+    ></textarea>
+
+    <div class="selectors">
+
+      <select id="sourceLang">
+        <option value="en">English</option>
+        <option value="bn">Bangla</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+      </select>
+
+      <span>➡️</span>
+
+      <select id="targetLang">
+        <option value="bn">Bangla</option>
+        <option value="en">English</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+      </select>
+
+    </div>
+
+    <button onclick="translateText()">
+      Translate
+    </button>
+
+    <div class="output">
+      <h3>Translated Text</h3>
+      <p id="outputText">Your translation will appear here...</p>
+    </div>
+
+    <div class="footer">
+      AI Internship Project 🚀
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
